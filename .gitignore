@@ -1,0 +1,35 @@
+# Build directories in root and all subdirectories
+build/
+
+# Compiled binaries and executables
+*.out
+*.exe
+*.app
+
+# Compiled object files and libraries
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+
+# Debugging symbols and core dumps
+*.dSYM/
+*.pdb
+core
+vgcore.*
+
+# Vim / Neovim swap and backup files
+*.swp
+*.swo
+*.swn
+*~
+
+# Emacs backup and lock files
+\#*#
+.\#*
+
+# VS Code and macOS system files
+.vscode/
+.DS_Store
